@@ -1,0 +1,179 @@
+*{
+padding: 0%;
+
+}
+
+.navbar{
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    font-size:20px ;
+    align-items: center;
+
+   
+}
+
+.navbar__tittle{
+      display: flex;
+    gap: 10px;
+    padding: 0px;
+    font-size: 20px;
+    align-items: center;
+
+   
+    
+}
+
+.navbar__icons__s1 img{
+    height: 35px;
+    width: 35px;
+}
+
+.navbar__icons__s1{
+    display: flex;
+    gap: 15px;
+    padding: 0px;
+    font-size: 20px;
+        align-items: center;
+
+   
+
+}
+.navbar__one{
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+    justify-content: space-around;
+    align-items: center;
+  width: 35%;
+ 
+   
+
+}
+
+.navbar__search{
+
+    border: solid rgb(43, 43, 43) 1px;
+    width: 80%;
+    height: 10px;
+    padding: 10px;
+    display: flex;
+    gap: 5px;
+    border-radius:5px;
+    align-items: center;
+
+
+   
+}
+.navbar__search input{
+    border: none;
+    width:80%;
+    font-size: 16px;
+
+}
+.navbar__search input:focus{
+    outline: none;
+}
+
+.down{
+    display: flex;
+
+    justify-content: flex-start;
+    gap: 30px;
+    border-bottom: solid rgb(91, 90, 90) 1px;
+   align-items: center;
+   height: 30px;
+ 
+   
+}
+
+.down__one{
+    
+    display: flex;
+    align-items: center;
+}
+
+.down__two{
+    display: flex;
+    align-items: center;
+}
+.down__three{
+    display: flex;
+    align-items: center;
+}
+.down__four{
+    display: flex;
+    align-items: center;
+}
+.down__five{
+    display: flex;
+    align-items: center;
+}
+
+
+.box{
+display: flex;
+background-color: black;
+padding-left: 120px;
+
+
+}
+
+.box__one{ 
+  
+    padding: 30px;
+    height:3500px ;
+    width: 300px;
+}
+.box__two{
+
+
+padding-left: 30px;
+padding-top: 40px;
+    height: 3500px;
+    width: 1000px;
+  
+
+}
+.two__s1{
+  
+padding-left: 10px;
+    height: 3500px;
+    width: 880px;
+    border:solid rgb(100, 100, 100) 1px;
+    border-radius: 10px;
+
+}
+
+.t1{
+    padding: 10px;
+    height: 90px;
+
+    
+}
+.t1__1{
+
+    border-bottom: solid rgb(100, 100, 100) 1px;
+    height: 90px;
+    color: azure;
+}
+
+.t2{
+
+    border-bottom: solid rgb(100, 100, 100) 1px;
+    height: 150px;
+    color: azure;
+}
+
+  .t3{
+
+    border-bottom: solid rgb(100, 100, 100) 1px;
+    height: 240px;
+    color: azure;
+}
+  .t4{
+
+    border-bottom: solid rgb(100, 100, 100) 1px;
+    height: 2000px;
+    color: azure;
+}
